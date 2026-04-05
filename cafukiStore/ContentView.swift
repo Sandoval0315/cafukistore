@@ -8,17 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
+    @StateObject var viewModel = CafeViewModel()
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            HomeView(viewModel: viewModel)
+                .tabItem {
+                    Label("Inicio", systemImage: "house")
+                }
+
+            CartView(viewModel: viewModel)
+                .tabItem {
+                    Label("Carrito", systemImage: "cart")
+                }
         }
-        .padding()
+        .tint(Color(.systemBlue))
     }
 }
 
 #Preview {
     ContentView()
 }
+

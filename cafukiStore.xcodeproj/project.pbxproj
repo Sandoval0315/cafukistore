@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4A22A7D22F82F91B0024D40C /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 4A22A7D12F82F91B0024D40C /* SDWebImageSwiftUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4A22A7A92F82EDFE0024D40C /* cafukiStore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cafukiStore.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4A22A7D22F82F91B0024D40C /* SDWebImageSwiftUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = cafukiStore;
 			packageProductDependencies = (
+				4A22A7D12F82F91B0024D40C /* SDWebImageSwiftUI */,
 			);
 			productName = cafukiStore;
 			productReference = 4A22A7A92F82EDFE0024D40C /* cafukiStore.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 4A22A7A02F82EDFE0024D40C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4A22A7D02F82F91B0024D40C /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4A22A7AA2F82EDFE0024D40C /* Products */;
 			projectDirPath = "";
@@ -328,6 +337,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4A22A7D02F82F91B0024D40C /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4A22A7D12F82F91B0024D40C /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4A22A7D02F82F91B0024D40C /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4A22A7A12F82EDFE0024D40C /* Project object */;
 }
